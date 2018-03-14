@@ -1,5 +1,3 @@
-# Auto deploy gitbook with s3 preview travis
-
 ### Pre Reqs
 * AWS Account
 * Gitbook source files
