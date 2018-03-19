@@ -1,3 +1,5 @@
+All of the Bandwidth docs site are setup to auto-deploy on each merge to the _master_ branch. **Note for bandwidth.github.io Repo that the _master_ branch is `gitbook` and the github-pages site is served from `master`**
+
 ### Pre Reqs
 * AWS Account
 * Gitbook source files
