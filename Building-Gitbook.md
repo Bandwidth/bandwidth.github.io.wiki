@@ -6,7 +6,7 @@ Standard structure includes two major objects `plugins` and `pluginsConfig`. The
 
 ### Example Book.json
 
-```json
+```javascript
 {
   "plugins": [
     "theme-bandwidth@1.9.3",
