@@ -16,4 +16,4 @@ This wiki covers how the Bandwidth documentation site(s) are built using [Gitboo
 
 ## Table of Contents
 
-* [Auto-deploy](./AutoDeploy-Gitbook-Preview.md)
+* [Auto-deploy](./AutoDeploy-Gitbook-Preview)
