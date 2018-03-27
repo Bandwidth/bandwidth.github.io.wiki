@@ -1,5 +1,6 @@
 ## Using Gitbook
 
+* [About Gitbook](About-Gitbook)
 * [Installing Gitbook](Installing-Gitbook)
 * [Building Gitbook](Building-Gitbook)
 * [Gitbook Plugins](Gitbook-Plugins)
