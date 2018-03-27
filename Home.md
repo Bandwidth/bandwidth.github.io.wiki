@@ -10,6 +10,7 @@ This wiki covers how the Bandwidth documentation site(s) are built using [Gitboo
 * [Gitbook Plugins](Gitbook-Plugins)
 * [Gitbook Templating](Gitbook-Templating)
 * [Gitbook Autodeploy](AutoDeploy-Gitbook-Preview)
+* [Gitbook Manual Deploy](Manual-Deploy)
 
 ## Day-to-Day
 

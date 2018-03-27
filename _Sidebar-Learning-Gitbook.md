@@ -6,3 +6,4 @@
 * [Gitbook Plugins](Gitbook-Plugins)
 * [Gitbook Templating](Gitbook-Templating)
 * [Gitbook Autodeploy](AutoDeploy-Gitbook-Preview)
+* [Gitbook Manual Deploy](Manual-Deploy)
