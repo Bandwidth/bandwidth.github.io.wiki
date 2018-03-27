@@ -134,7 +134,7 @@ The other common layout uses both the `multimethod` & `extendmethod` template ta
 
 The only _gotcha_ with this system is the `{% multimethod %}` tag.
 
-**⚠️ ANY DOCUMENT THAT WISHES TO USE `{% extendmethod %}` MUST START WITH `{% multimethod %} {% endmultimethod %}` **
+⚠️ **ANY DOCUMENT THAT WISHES TO USE `{% extendmethod %}` MUST START WITH `{% multimethod %} {% endmultimethod %}`**
 
 The `{% multimethod %}` tag is used to grab various `sample` languages specified within the various `{% extendmethod %}`.  It's a relatively hacked together solution that works with few fallouts.
 
