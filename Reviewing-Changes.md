@@ -1,4 +1,8 @@
-This doc covers the general steps to take when reviewing changes to the documentation
+This doc covers the general steps to take when reviewing changes to the documentation.
+
+There is a [`PULL_REQUEST_TEMPLATE`](https://github.com/Bandwidth/bandwidth.github.io/blob/gitbook/.github/PULL_REQUEST_TEMPLATE.md)
+
+In each directory that is put in the comment section of each opened pull request.
 
 ## Make sure that the changes are live
 
