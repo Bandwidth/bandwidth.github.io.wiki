@@ -1,4 +1,4 @@
-All of the Bandwidth docs site are setup to auto-deploy on each merge to the _master_ branch. **Note for bandwidth.github.io Repo that the _master_ branch is `gitbook` and the github-pages site is served from `master`**
+All of the Bandwidth docs site are setup to auto-deploy on each merge to the _master_ branch. **Note for bandwidth.github.io Repo that the _master_ branch is `gitbook` and the github-pages site is served from `master` (as well as being sent to s3://old.dev.bandwidth.com). `stop-gap-v2` also builds seperately, and is deployed to s3://stop-gap**
 
 ### Pre Reqs
 * AWS Account
